@@ -1,331 +1,359 @@
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bootstrap project</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" />
 
     <style>
-        .hero{
-        background-image: url('https://cdn.pixabay.com/photo/2022/05/17/05/03/vegetable-gravy-7201669_640.jpg');
-        background-size:cover;
-        background-position:center;
-        height:90vh;
-        display: flex;
-        align-items: center;
-        color: white;
-        text-align: center;
-        text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+        .hero {
+            background-image: url('https://cdn.pixabay.com/photo/2022/05/17/05/03/vegetable-gravy-7201669_640.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
 
         }
     </style>
 </head>
+
 <body>
     <nav class="navbar navbar   navbar-dark bg-dark sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="#" >South India</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#about">about</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#menu">menu</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#testimonials">testimonals</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#contact">contact</a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
+        <div class="container">
+            <a class="navbar-brand" href="#">South India</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#about">about</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">testimonals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-<header class="hero">
-    <div class="container">
-        <h1>Welcome to Kumar Restaurant</h1>
-        <p class="lead" style="color:rgb(202, 202, 15);">We are here to serve the best testy south indian foods which is famous for veg and non-veg foods .</p>
-    <a href="#menu" class="btn btn-warning btn-lg mt-3">Explore menu</a>
-    </div>
-</header>
+    <header class="hero">
+        <div class="container">
+            <h1>Welcome to Kumar Restaurant</h1>
+            <p class="lead" style="color:rgb(202, 202, 15);">We are here to serve the best testy south indian foods
+                which is famous for veg and non-veg foods .</p>
+            <a href="#menu" class="btn btn-warning btn-lg mt-3">Explore menu</a>
+        </div>
+    </header>
 
-<section id="menu" class="py-5">
-    <div class="container text-center">
-        <h1 class="mb-5" style="color:rgb(255, 115, 0)">Popular Dishes</h1>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://www.yummyfoodrecipes.com/resources/picture/org/Karnataka-Style-Masala-Dosa.jpg"
-                    class="card-img-top menu-img" alt="Dish 1">
-                    <div class="card-body">
-                        <h5 class="card-title">Masala Dosa</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://img.freepik.com/premium-photo/idli-vada-sambhar-also-known-as-idly-medu-wada-sambar_1093310-755.jpg"
-                    class="card-img-top menu-img" alt="Dish 2">
-                    <div class="card-body">
-                        <h5 class="card-title">Idli vada</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://i.ytimg.com/vi/85M7CPdm-wE/hqdefault.jpg"
-                    class="card-img-top menu-img" alt="Dish 3">
-                    <div class="card-body">
-                        <h5 class="card-title">Puliyogare</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://dukaan.b-cdn.net/700x700/webp/4420984/58dfd4d9-6975-4e74-9027-758740ffcbf6/vegetable-pulav-recipe-7b01474d-c5aa-47ea-b1c1-6a7526627b2f.jpg"
-                    class="card-img-top menu-img" alt="Dish 4">
-                    <div class="card-body">
-                        <h5 class="card-title">Veg-pulav</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_960,w_960//InstamartAssets/1/paneer_pulao.webp"
-                    class="card-img-top menu-img" alt="Dish 5">
-                    <div class="card-body">
-                        <h5 class="card-title">Paneer palav</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/05/mushroom-biryani.jpg"
-                    class="card-img-top menu-img" alt="Dish 6">
-                    <div class="card-body">
-                        <h5 class="card-title">Mushroom Biryani</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://www.oneplateplease.com/wp-content/uploads/2021/08/Chicken-Kabab.jpg"
-                    class="card-img-top menu-img" alt="Dish 7">
-                    <div class="card-body">
-                        <h5 class="card-title">Chicken Kabab</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://selfiefamily.com/wp-content/uploads/2021/03/Grilled-Chicken-Full.jpg"
-                    class="card-img-top menu-img" alt="Dish 8">
-                    <div class="card-body">
-                        <h5 class="card-title">Grilled chicken</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://brightcaterers.com/wp-content/uploads/2021/07/cropped-WhatsApp-Image-2021-07-12-at-5.37.45-AM-9-1.jpeg"
-                    class="card-img-top menu-img" alt="Dish 9">
-                    <div class="card-body">
-                        <h5 class="card-title">chicken Lolipop</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://c.ndtvimg.com/2021-09/i09jqqbg_mutton-65_625x300_15_September_21.jpg?im=FaceCrop,algorithm=dnn,width=384,height=384"
-                    class="card-img-top menu-img" alt="Dish 10">
-                    <div class="card-body">
-                        <h5 class="card-title">Mutton 65</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://dukaan.b-cdn.net/700x700/webp/198508/05174c04-4f96-462d-9c8e-b02b4188297d.png"
-                    class="card-img-top menu-img" alt="Dish 11">
-                    <div class="card-body">
-                        <h5 class="card-title">Kal soup</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2021/03/Best-Mutton-Biryani-Recipe.jpg"
-                    class="card-img-top menu-img" alt="Dish 12">
-                    <div class="card-body">
-                        <h5 class="card-title">Mutton biryani</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://www.licious.in/blog/wp-content/uploads/2022/06/chicken-hyderabadi-biryani-01.jpg"
-                    class="card-img-top menu-img" alt="Dish 13">
-                    <div class="card-body">
-                        <h5 class="card-title">Chicken Biryani</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://palatesdesire.com/wp-content/uploads/2022/05/Egg-biryani-recipe@palates-desire.jpg"
-                    class="card-img-top menu-img" alt="Dish 14">
-                    <div class="card-body">
-                        <h5 class="card-title">Egg Biryani</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://www.yummytummyaarthi.com/wp-content/uploads/2018/03/1-6-500x500.jpg"
-                    class="card-img-top menu-img" alt="Dish 15">
-                    <div class="card-body">
-                        <h5 class="card-title">Mutton Keema Balls</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://spicecravings.com/wp-content/uploads/2020/12/Paneer-kathi-Roll-Featured-1.jpg"
-                    class="card-img-top menu-img" alt="Dish 16">
-                    <div class="card-body">
-                        <h5 class="card-title">Veg Paneer Roll</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://jalojog.com/wp-content/uploads/2024/03/Chicken_Roll.jpg"
-                    class="card-img-top menu-img" alt="Dish 17">
-                    <div class="card-body">
-                        <h5 class="card-title">chicken Roll</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div><div class="col-md-4">
-                <div class="card">
-                    <img src="https://c.ndtvimg.com/2021-03/8mn2cqpg_tempeh-kathi-roll_625x300_31_March_21.jpg?im=FaceCrop,algorithm=dnn,width=384,height=384"
-                    class="card-img-top menu-img" alt="Dish 1">
-                    <div class="card-body">
-                        <h5 class="card-title">Mutton roll</h5>
-                        <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+    <section id="menu" class="py-5">
+        <div class="container text-center">
+            <h1 class="mb-5" style="color:rgb(255, 115, 0)">Popular Dishes</h1>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.yummyfoodrecipes.com/resources/picture/org/Karnataka-Style-Masala-Dosa.jpg"
+                            class="card-img-top menu-img" alt="Dish 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Masala Dosa</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
 
-<section id="testimonals" class="py-5 bg-light">
-    <div class="container text-center">
-        <h2 class="mb-4">Customer Testimonials</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p>You see food images on Instagram, and how mouthwatering are they? Their food presentation and taste are just like that. Very fancy yet delicious.</p>
-                <footer class="blockquote-footer">Keerthana</footer>
-            </blockquote>
-        </div>
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p> I have become a big fan of the quality of the ingredients. Very fresh and aromatic. A must-try if you haven't already.</p>
-                <footer class="blockquote-footer">Anusha devang</footer>
-            </blockquote>
-        </div>
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p>The staff were super friendly and courteous to suggest a few dishes. Super fresh and totally worth it.</p>
-                <footer class="blockquote-footer">Vinay shetty</footer>
-            </blockquote>
-        </div>
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p>Better than I thought. The food are delicious and different from the ones you'll have somewhere else. There are many such restaurants</p>
-                <footer class="blockquote-footer">Ravi gowda</footer>
-            </blockquote>
-        </div>
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p> After trying many fancy restaurants, I can say their service is just as good. It's quick, and the prices are fair for what you get</p>
-                <footer class="blockquote-footer">krishna</footer>
-            </blockquote>
-        </div>
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p>Along with the amazing dishes, the ambiance stood out. The great quality and comfortable atmosphere make it worth it.</p>
-                <footer class="blockquote-footer">Murari</footer>
-            </blockquote>
-        </div>
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p> I loved my experience. The ambiance is good, the food and beverage options are unique and delicious</p>
-                <footer class="blockquote-footer">Rama</footer>
-            </blockquote>
-        </div>
-        
-        <div class="col-md-4">
-            <blockquote class="blockquote">
-                <p>Taste is awesome, Afordable price</p>
-                <footer class="blockquote-footer">Hanumanthu</footer>
-            </blockquote>
-        </div>
-       </div> 
-    </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://img.freepik.com/premium-photo/idli-vada-sambhar-also-known-as-idly-medu-wada-sambar_1093310-755.jpg"
+                            class="card-img-top menu-img" alt="Dish 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Idli vada</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
 
-</section>
-   
-<section id="about" class="py-5 bg-light">
-    <div class="container text-center">
-        <h2 class="mb-4">About Us</h2>
-        <p class="lead">This Restaurant is from Kumar-kala associaton and We are here serve you the "homemade taste," spicy and flavorful dishes like veg and non veg, and various curries, and the use of key ingredients like coconut, curry leaves, and tamarind</p>
-    </div>
-</section>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://i.ytimg.com/vi/85M7CPdm-wE/hqdefault.jpg" class="card-img-top menu-img"
+                            alt="Dish 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Puliyogare</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://dukaan.b-cdn.net/700x700/webp/4420984/58dfd4d9-6975-4e74-9027-758740ffcbf6/vegetable-pulav-recipe-7b01474d-c5aa-47ea-b1c1-6a7526627b2f.jpg"
+                            class="card-img-top menu-img" alt="Dish 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Veg-pulav</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_960,w_960//InstamartAssets/1/paneer_pulao.webp"
+                            class="card-img-top menu-img" alt="Dish 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Paneer palav</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/05/mushroom-biryani.jpg"
+                            class="card-img-top menu-img" alt="Dish 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Mushroom Biryani</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.oneplateplease.com/wp-content/uploads/2021/08/Chicken-Kabab.jpg"
+                            class="card-img-top menu-img" alt="Dish 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Chicken Kabab</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://selfiefamily.com/wp-content/uploads/2021/03/Grilled-Chicken-Full.jpg"
+                            class="card-img-top menu-img" alt="Dish 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Grilled chicken</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://brightcaterers.com/wp-content/uploads/2021/07/cropped-WhatsApp-Image-2021-07-12-at-5.37.45-AM-9-1.jpeg"
+                            class="card-img-top menu-img" alt="Dish 9">
+                        <div class="card-body">
+                            <h5 class="card-title">chicken Lolipop</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://c.ndtvimg.com/2021-09/i09jqqbg_mutton-65_625x300_15_September_21.jpg?im=FaceCrop,algorithm=dnn,width=384,height=384"
+                            class="card-img-top menu-img" alt="Dish 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Mutton 65</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://dukaan.b-cdn.net/700x700/webp/198508/05174c04-4f96-462d-9c8e-b02b4188297d.png"
+                            class="card-img-top menu-img" alt="Dish 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Kal soup</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2021/03/Best-Mutton-Biryani-Recipe.jpg"
+                            class="card-img-top menu-img" alt="Dish 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Mutton biryani</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.licious.in/blog/wp-content/uploads/2022/06/chicken-hyderabadi-biryani-01.jpg"
+                            class="card-img-top menu-img" alt="Dish 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Chicken Biryani</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://palatesdesire.com/wp-content/uploads/2022/05/Egg-biryani-recipe@palates-desire.jpg"
+                            class="card-img-top menu-img" alt="Dish 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Egg Biryani</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://www.yummytummyaarthi.com/wp-content/uploads/2018/03/1-6-500x500.jpg"
+                            class="card-img-top menu-img" alt="Dish 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Mutton Keema Balls</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://spicecravings.com/wp-content/uploads/2020/12/Paneer-kathi-Roll-Featured-1.jpg"
+                            class="card-img-top menu-img" alt="Dish 16">
+                        <div class="card-body">
+                            <h5 class="card-title">Veg Paneer Roll</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://jalojog.com/wp-content/uploads/2024/03/Chicken_Roll.jpg"
+                            class="card-img-top menu-img" alt="Dish 17">
+                        <div class="card-body">
+                            <h5 class="card-title">chicken Roll</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://c.ndtvimg.com/2021-03/8mn2cqpg_tempeh-kathi-roll_625x300_31_March_21.jpg?im=FaceCrop,algorithm=dnn,width=384,height=384"
+                            class="card-img-top menu-img" alt="Dish 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Mutton roll</h5>
+                            <p class="card-text">Served with fresh herbs and seasonal vegetables</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonals" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="mb-4">Customer Testimonials</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p>You see food images on Instagram, and how mouthwatering are they? Their food presentation and
+                            taste are just like that. Very fancy yet delicious.</p>
+                        <footer class="blockquote-footer">Keerthana</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p> I have become a big fan of the quality of the ingredients. Very fresh and aromatic. A
+                            must-try if you haven't already.</p>
+                        <footer class="blockquote-footer">Anusha devang</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p>The staff were super friendly and courteous to suggest a few dishes. Super fresh and totally
+                            worth it.</p>
+                        <footer class="blockquote-footer">Vinay shetty</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p>Better than I thought. The food are delicious and different from the ones you'll have
+                            somewhere else. There are many such restaurants</p>
+                        <footer class="blockquote-footer">Ravi gowda</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p> After trying many fancy restaurants, I can say their service is just as good. It's quick,
+                            and the prices are fair for what you get</p>
+                        <footer class="blockquote-footer">krishna</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p>Along with the amazing dishes, the ambiance stood out. The great quality and comfortable
+                            atmosphere make it worth it.</p>
+                        <footer class="blockquote-footer">Murari</footer>
+                    </blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p> I loved my experience. The ambiance is good, the food and beverage options are unique and
+                            delicious</p>
+                        <footer class="blockquote-footer">Rama</footer>
+                    </blockquote>
+                </div>
+
+                <div class="col-md-4">
+                    <blockquote class="blockquote">
+                        <p>Taste is awesome, Afordable price</p>
+                        <footer class="blockquote-footer">Hanumanthu</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="mb-4">About Us</h2>
+            <p class="lead">This Restaurant is from Kumar-kala associaton and We are here serve you the "homemade
+                taste," spicy and flavorful dishes like veg and non veg, and various curries, and the use of key
+                ingredients like coconut, curry leaves, and tamarind</p>
+        </div>
+    </section>
 
 
     <section id="contact" class="py-5">
         <div class="container text-center">
             <h2 class="mb-4">Contact Us</h2>
             <p class="lead">
-                <i class="fa-solid fa-location-pin"></i> Pete bedi main road kumar restaurants Holenarasipura<br/>
-                <i class="fa-solid fa-mobile"></i>  +9353766899<br/>
-                <i class="fa-solid fa-envelope"></i>  southindian@gmail.com
+                <i class="fa-solid fa-location-pin"></i> Pete bedi main road kumar restaurants Holenarasipura<br />
+                <i class="fa-solid fa-mobile"></i> +144851552<br />
+                <i class="fa-solid fa-envelope"></i> southindian@gmail.com
             </p>
             <div class="mt-4">
-              
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7781.775027492757!2d76.2376069406577!3d12.785812850050823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba56840af6b3ee1%3A0x8e535128b416626f!2sHolenarasipur%2C%20Karnataka%20573211!5e0!3m2!1sen!2sin!4v1756632532406!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
-               
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7781.775027492757!2d76.2376069406577!3d12.785812850050823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba56840af6b3ee1%3A0x8e535128b416626f!2sHolenarasipur%2C%20Karnataka%20573211!5e0!3m2!1sen!2sin!4v1756632532406!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>"
+
             </div>
         </div>
     </section>
@@ -337,6 +365,9 @@
     </footer>
 
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>

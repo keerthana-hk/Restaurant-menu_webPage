@@ -62,7 +62,7 @@ No build tools or dependencies needed — it runs entirely in the browser!
 ## 📍 Restaurant Info
 
 - 📌 **Address:** Pete Bedi Main Road, Kumar Restaurants, Holenarasipura
-- 📞 **Phone:** +9353766899
+- 📞 **Phone:** +144851552
 - 📧 **Email:** southindian@gmail.com
 
 ---
